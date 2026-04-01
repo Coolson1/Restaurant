@@ -1,0 +1,51 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* NAV STYLING  */
+
+.main-nav {
+    background-color: #ffa500;
+    height: 90px;
+    position: fixed;
+    width: 100%;
+    z-index: 50;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-logo {
+    color: #fff;
+    font-size: 25px;
+    margin-left: 50px;
+    text-decoration: none;
+    list-style: none;
+    font-weight: bold;
+}
+
+.nav-items {
+    display: flex;
+    gap: 30px;
+    margin-right: 20px;
+}
+
+.nav-items li {
+    list-style: none;
+}
+
+.nav-items li a {
+    color: #fff;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.book {
+    background-color: #fff;
+    color: #ffa500 !important;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+}
