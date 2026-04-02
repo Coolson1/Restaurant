@@ -455,3 +455,106 @@ body {
     margin-left: 20px;
     margin-top: 10px;
 }
+
+/* CONTACT STYLING  */
+
+.booking {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* LEFT IMAGE */
+.left {
+    flex: 1;
+    background: url("images/contactimg.jpeg") center/cover no-repeat;
+}
+
+/* RIGHT FORM */
+.right {
+    flex: 1;
+    background: #f5f5f5;
+    padding: 100px;
+}
+
+.right h1 {
+    font-size: 48px;
+    color: #6b4f2b;
+    margin-bottom: 10px;
+}
+
+.right p {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 15px 0 5px;
+}
+
+input, textarea {
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: none;
+}
+
+/* ROW (2 inputs side by side) */
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row div {
+    flex: 1;
+}
+
+.num, .message {
+    position: relative;
+    top: 20px;
+}
+
+.number {
+    position: relative;
+    top: 30px;
+}
+
+.date {
+    position: relative;
+    top: 5px;
+}
+
+.datee {
+    position: relative;
+    top: 50px;
+    right: 50px;
+}
+
+.mess {
+    position: relative;
+    top: 30px;
+}
+
+.contact-btn {
+    position: relative;
+    top: 40px;
+    left: 20px;
+    width: 500px;
+    border-radius: 30px;
+    border: none;
+    background-color: #ffa500;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 15px;
+}
