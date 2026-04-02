@@ -2,6 +2,11 @@
     padding: 0;
     margin: 0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
 }
 
 /* NAV STYLING  */
@@ -204,4 +209,124 @@
     color: #ffa500;
     border: 2px solid #ffa500;
     cursor: pointer;
+}
+
+/* MENU STYLING  */
+
+.menu {
+    min-height: 100vh;
+    background-color: #f5f5dc;
+    padding: 100px;
+}
+
+.menu h2 {
+    text-align: center;
+    position: relative;
+    top: 20px;
+    font-size: 50px;
+    color: #a52a2a;
+}
+
+.breakfast-foods {
+    position: relative;
+    top: 50px;
+    background-color: #fff;
+    width: 100%;
+    left: -20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.b-text h3 {
+    font-size: 30px;
+}
+
+.b-foods {
+    display: flex;
+    gap: 40px;
+}
+
+.b-img img {
+    width: 300px;
+    height: 200px;
+}
+
+.b-items {
+    display: flex;
+    gap: 20px;
+    position: relative;
+    top: 20px;
+}
+
+.b-items p {
+    border: 2px solid #ffa500;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.b-btn {
+    position: relative;
+    top: 40px;
+    width: 200px;
+    background-color: #ffa500;
+    padding: 10px;
+    border: none;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 30px;
+}
+
+.others {
+    display: flex;
+    margin-top: 90px;
+    /* gap: 10px;  */
+    justify-content: space-around;
+}
+
+.others p {
+    margin-top: 20px;
+}
+
+.hambuger, .Scwarmah {
+    background: #fff;
+    width: 450px;
+    padding: 20px;
+    border-radius: 20px;
+    height: 130px;
+}
+
+.hambuger {
+    position: relative;
+    left: 10px;
+}
+
+.Scwarmah {
+    position: relative;
+    right: 10px;
+}
+
+.Achekeh {
+    background: #fff;
+    width: 450px;
+    position: relative;
+    top: 20px;
+    left: 30px;
+    border-radius: 20px;
+    height: 130px;
+    padding: 20px;
+
+}
+
+.Achekeh p {
+    margin-top: 20px;
+}
+
+.other-btn {
+    margin-top: 10px;
+    width: 150px;
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 15px;
+    border: none;
+    background-color: #ffa500;
 }
